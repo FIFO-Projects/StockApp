@@ -13,7 +13,7 @@ export const Header: React.FC<HeaderProps> = ({ onLogout, onOpenSettings, userna
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <div className="flex items-center gap-2 text-emerald-400">
           <TrendingUp className="h-6 w-6" />
-          <span className="text-xl font-bold text-slate-100 tracking-tight">Sttock</span>
+          <span className="text-xl font-bold text-slate-100 tracking-tight">Stock</span>
         </div>
         
         <div className="flex items-center gap-4">
